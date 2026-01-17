@@ -1,0 +1,10 @@
+[project]
+name = "company_db_server"
+version = "0.1.0"
+description = "anywhere company database server"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastmcp>=2.13.0",  
+    "psycopg2>=2.9.11",
+]
